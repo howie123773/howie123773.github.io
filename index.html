@@ -207,15 +207,6 @@ dialog:has(.proof) .round{top:1em;right:1em;background:#eee5dd}
 .highlights .photo-stat small{font-size:5.35cqw}
 .highlights .photo-stat b{font-size:18cqw;padding-top:3.6cqw}
 .highlights .ai-stat b{font-size:16cqw;padding-top:5cqw}
-.highlights .koc-stat{grid-row:span 2;aspect-ratio:auto;align-self:stretch;background:#f5f5f5}
-.highlights .koc-stat img{width:96%;left:2%;top:4%;height:auto}
-.highlights .koc-stat:before{background:linear-gradient(180deg,transparent 25%,#211f2b22 31%,#191723d4 40%,#211f2b 52%,#191923)}
-.koc-stat .evidence-line{height:9%;font-size:5.35cqw}
-.highlights .koc-stat b{height:19%;padding-top:8cqw;font-size:19cqw}
-.highlights .koc-stat small{height:12%;font-size:6cqw}
-.koc-data{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff36;padding:6% 0 8%;margin:0 7%;font-size:4.5cqw;color:#ece4ef}
-.koc-data span+span{padding-left:12%;border-left:1px solid #ffffff36}
-.koc-data strong{display:block;margin-bottom:.35em;font-size:1.46em;color:white;letter-spacing:-.04em}
 .summary .community{background:linear-gradient(150deg,#b9e2db,#85adae 40%,#263641)}
 .community:before{background:linear-gradient(180deg,transparent 15%,#112a3970 32%,#122d39ed 49%,#11242d)}
 .topics,.note-art{position:absolute;inset:0 0 auto;height:37%;z-index:-2}
@@ -230,23 +221,6 @@ dialog:has(.proof) .round{top:1em;right:1em;background:#eee5dd}
 .note-art i:nth-child(2){transform:translateX(65%) rotate(14deg);background:#ffe8d8}
 .note-art i:last-child{transform:rotate(-3deg);background:#d92946;font-size:8.4cqw;font-weight:800;letter-spacing:-.06em;text-align:center;line-height:3;font-style:normal}
 .community .evidence-line span:last-child{flex:1.45}
-/* Career entries */
-.career{margin:0 auto clamp(32px,4vw,65px);padding:clamp(24px,3.5vw,62px);color:var(--sub);overflow-wrap:anywhere}
-.career-intro{display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center}
-.career-intro h3{font-size:clamp(32px,3.4vw,58px);margin:.23em 0 .1em;color:var(--ink);font-weight:600;letter-spacing:-.04em}
-.career-intro h4{font-weight:500;font-size:1.15em;margin:0 0 .95em;color:#885278}
-.career-photo{display:block;position:relative;overflow:hidden;border-radius:1.15em;width:100%;cursor:zoom-in}
-.career-photo img{display:block;width:100%;height:auto}
-.career-photo .expand{width:32px;height:32px;right:12px;top:12px}
-.career-photo .expand svg{width:17px;height:17px}
-#iflytek .career-intro{grid-template-columns:minmax(0,1fr) 30%}
-.career h5{margin:1.7em 0 .7em;padding-top:1.35em;border-top:1px solid #76595033;font-size:1.15em;font-weight:600;color:var(--ink)}
-.outcomes{padding:0;list-style:none;margin:0}
-.outcomes li{position:relative;padding-left:1.35em}
-.outcomes li+li{margin-top:1.25em}
-.outcomes li::before{content:"";position:absolute;top:.69em;left:0;width:.48em;height:.48em;border-radius:1px;background:#a26a91}
-.career strong{font-weight:600;color:#804366}
-.outcomes li>strong:first-child,.career p strong{color:#302628}
 dialog:has(.proof) img{width:auto;height:auto;object-fit:contain}
 dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="assets/iflytek"]){width:min(95vw,980px);max-width:95vw}
 .proof p:empty{display:none}
@@ -266,16 +240,6 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
  .highlights .ai-stat b{font-size:16.7cqw;padding-top:6cqw}
  .highlights .photo-stat small{font-size:6cqw;letter-spacing:-.034em;gap:.22em}
  .highlights .evidence-line{font-size:5.75cqw}
- .highlights .koc-stat{grid-column:1/-1;grid-row:auto;aspect-ratio:2.12;position:relative;display:grid;grid-template-columns:43% 57%;grid-template-rows:49% 19% 32%;background:linear-gradient(90deg,#f5f5f5 43%,#242331 43%)}
- .highlights .koc-stat::before{background:linear-gradient(180deg,transparent 45%,#15141b25 56%,#171421ea 78%,#211e29 100%);width:43%}
- .highlights .koc-stat img{width:43%;left:0;top:6%}
- .koc-stat .expand{right:auto;left:2%;top:5%;width:1.7em;height:1.7em;font-size:3.2cqw}
- .koc-stat .expand svg{width:1em;height:1em}
- .highlights .koc-stat .evidence-line{grid-area:1 / 1 / 4 / 2;align-self:end;height:22%;border:0;font-size:3.6cqw}
- .highlights .koc-stat b{grid-area:1 / 2;height:auto;align-self:end;font-size:10.7cqw;padding:0 0 1.5cqw 7%}
- .highlights .koc-stat small{grid-area:2 / 2;height:auto;font-size:3.85cqw}
- .koc-data{grid-area:3 / 2;padding:4% 0 0;font-size:3cqw}
- .koc-data strong{font-size:1.22em;margin-bottom:.3em}
  .career{padding:21px;font-size:15px;line-height:1.85}
  .career-intro,#iflytek .career-intro{display:flex;flex-direction:column;gap:20px;align-items:stretch}
  .career h5{margin-top:1.2em;padding-top:1.1em}
@@ -283,6 +247,131 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
  #iflytek .career-photo img{aspect-ratio:1;object-fit:cover;object-position:50% 54%}
  .highlights .notes .evidence-line,.highlights .community .evidence-line{font-size:6.4cqw}
 }
+
+[hidden]{display:none!important}
+.highlights .ai-stat{grid-row:span 2;aspect-ratio:auto;align-self:stretch;background:#201a29}
+.highlights .ai-stat img{top:0}
+.highlights .ai-stat:before{background:linear-gradient(transparent 23%,#130d1b99 40%,#201a29 62%)}
+.highlights .ai-stat .evidence-line{height:9%;font-size:5.1cqw}
+.highlights .ai-stat b{height:17%;padding-top:6cqw;font-size:16cqw}
+.highlights .ai-stat small{height:12%;font-size:5.65cqw}
+.ai-more{display:flex;justify-content:space-between;align-items:center;margin:0 7%;border-top:1px solid #ffffff44;height:22%;font-size:4.35cqw;color:#f1dfdb}
+.ai-more strong{display:block;font-size:1.8em;color:#fff;margin-bottom:.18em}
+#experience,#life{--accent:#864d71;--rim:1px solid #81566038;--r:clamp(14px,1.35vw,23px)}
+#experience .section-title{margin-bottom:2em}
+.waypoints,.stops,.turns,.strip{display:flex;align-items:center}
+.waypoints{max-width:850px;margin:0 auto 1.7em;align-items:flex-start;--d:clamp(38px,3.2vw,52px)}
+.stops{flex:1;position:relative}
+.stops:before{content:"";position:absolute;inset:calc(var(--d) / 2) 12.5% auto;border-top:1px solid #89597266}
+.stops a{position:relative;flex:1;text-align:center;font-weight:500;font-size:clamp(13px,1.04vw,18px);color:#64575a;line-height:1.5}
+.stops span,.jump,.turns button{border-radius:50%;display:grid;place-items:center;line-height:1;border:1px solid #81566033;background:#fffaf3;transition:background .18s,color .18s}
+.stops span,.jump{width:var(--d);height:var(--d)}
+.stops span{margin:0 auto .65em;font-size:.92em}
+.stops [aria-current=true]{color:var(--accent);font-weight:650}
+.stops [aria-current=true] span{background:var(--accent);color:#fff;box-shadow:0 0 0 5px #90547818}
+.jump,.turns button{font:400 21px/1 Arial;color:#653c54;background:#ffffff95}
+.station,.journal{display:grid;grid-template-columns:1.18fr 1fr;gap:5%;align-items:center;padding:clamp(24px,3.2vw,56px);scroll-margin-top:115px;touch-action:pan-y pinch-zoom}
+.journal{scroll-margin-top:12px}
+.station>* , .journal>*{min-width:0}
+.station h3,.journal h3{font-size:clamp(32px,3vw,50px);font-weight:600;margin:.16em 0 .1em}
+.station h4{font-size:1.1em;color:var(--accent);font-weight:500;margin-bottom:1.1em}
+.station strong,.journal strong{color:var(--accent)}
+.chapter strong:first-child{color:var(--ink)}
+.station p,.journal p{line-height:1.85;overflow-wrap:anywhere}
+.topics-nav{display:flex;flex-wrap:wrap;gap:.36em;padding:1em 0;border-top:var(--rim)}
+.topics-nav button{padding:.45em .82em;background:#fff9;border:var(--rim);border-radius:2em;font-size:.84em;line-height:1.45}
+.topics-nav [aria-pressed=true]{background:var(--accent);color:white}
+.chapter{min-height:11.1em}
+.turns{gap:12px;font:500 13px/1.4 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;color:#6b515a}
+.station-copy>.turns{margin-top:1.3em}
+.turns button{width:38px;height:38px}
+.open-shot{width:100%;position:relative;overflow:hidden;display:block;border-radius:var(--r);cursor:zoom-in}
+.open-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.open-shot .expand{font-size:16px;top:12px;right:12px}
+.open-shot svg{width:17px;height:17px}
+.station-media .open-shot{aspect-ratio:1.15}
+#iflytek .open-shot{aspect-ratio:1;max-width:420px;margin:auto}
+#iflytek img{object-position:center 60%}
+.chapters{min-height:12em;border-top:var(--rim)}
+.chapters h5{font-size:1.12em;margin:1em 0 .5em}
+.tea-result{font-size:.89em;margin-top:1.3em}
+.tea-result strong{font-size:1.38em;padding-left:.5em}
+.note-cover{background:linear-gradient(140deg,#ffcdb8,#cd485c 45%,#78243a);display:flex;flex-direction:column;justify-content:center;padding:12%;color:white;border-radius:var(--r);aspect-ratio:1.18}
+.note-cover b{font-size:clamp(56px,6.2vw,105px);letter-spacing:-.06em;line-height:1.35}
+.note-cover small{letter-spacing:.18em}
+.frames{position:relative;height:clamp(320px,30vw,505px);background:#ece3d7;border-radius:var(--r)}
+.frames [data-frame],.frames .open-shot{height:100%}
+.frames .open-shot img{object-fit:contain}
+.strip{margin-top:14px;gap:clamp(4px,.5vw,8px)}
+.strip [data-pick]{flex:0 1 48px;min-width:0;aspect-ratio:1;border-radius:9px;overflow:hidden;opacity:.62}
+.strip [aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--accent);opacity:1}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.strip .turns{margin-left:auto;padding-left:4px;gap:clamp(5px,.6vw,12px)}
+#photography{grid-template-columns:1.07fr 1fr}
+#photography .frames{background:#242321}
+.journal p{margin-top:1em}
+.journal+.journal{margin-top:2.6em}
+#interview{grid-template-columns:1.6fr 1fr}
+.interview-shot{width:min(100%,300px);margin:auto}
+.interview-shot .open-shot{aspect-ratio:484/844}
+dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
+.proof .turns{justify-content:center;margin-top:16px}
+@media(hover:hover){
+ .stops a:hover span,.jump:hover,.turns button:hover,.topics-nav button:hover{background:#653c54;color:white}
+ .strip button:hover{opacity:1}
+}
+@media(max-width:1000px){
+ .station,.journal{gap:4%}
+ .strip .turns{font-size:11px}
+ .strip .turns button{width:32px;height:32px}
+ .topics-nav button{padding:.4em .58em}
+}
+@media(max-width:760px){
+ .highlights .ai-stat{grid-row:auto;grid-column:1/-1;aspect-ratio:1.96;display:grid;grid-template-columns:44% 56%;grid-template-rows:42% 22% 36%}
+ .highlights .ai-stat img{width:44%;height:100%;object-fit:cover}
+ .highlights .ai-stat:before{width:44%;background:linear-gradient(transparent 50%,#160f1df0)}
+ .highlights .ai-stat .evidence-line{grid-area:1/1/4/2;align-self:end;font-size:2.35cqw;height:19%;border:0}
+ .highlights .ai-stat b{grid-area:1/2;height:auto;align-self:end;font-size:8.9cqw;padding:0 0 2cqw 7%}
+ .highlights .ai-stat small{grid-area:2/2;height:auto;font-size:3.35cqw}
+ .ai-more{grid-area:3/2;height:100%;font-size:2.73cqw}
+ .ai-more strong{font-size:1.52em}
+ .waypoints{--d:34px;width:104%;margin:0 -2% 1.2em}
+ .stops a{font-size:clamp(11px,3.12vw,15px);white-space:nowrap}
+ .stops span{font-size:12px}
+ .station,#photography,.journal,#interview{grid-template-columns:1fr;gap:20px;padding:clamp(16px,5vw,30px)}
+ .station h3,.journal h3{font-size:28px}
+ .station h4{font-size:16px;margin-bottom:.7em}
+ .topics-nav{gap:5px;padding:.8em 0}
+ .topics-nav button{font-size:clamp(11px,3.15vw,14px);padding:.55em .65em}
+ .chapter,.chapters{min-height:0}
+ .station-copy>.turns{margin:1em auto 0;justify-content:center}
+ .station-media .open-shot,#iflytek .open-shot{aspect-ratio:1.8;max-width:none}
+ #iflytek img{object-position:center 69%}
+ .note-cover{aspect-ratio:1.85;padding:6%}
+ .frames{height:min(89vw,420px)}
+ .strip{gap:6px}
+ .strip [data-pick]{flex-basis:42px}
+ .strip .turns{font-size:12px;gap:6px}
+ .strip .turns button{width:35px;height:35px}
+ .journal-text{grid-row:1}
+ .journal+.journal{margin-top:20px}
+ .interview-shot{width:min(85%,264px)}
+ .tea-result{margin-top:.5em}
+ .proof h3{font-size:15px}
+ dialog:has(.proof){padding:16px}
+ .proof img{max-height:61dvh}
+}
+@media(max-width:395px),(min-width:761px) and (max-width:895px){
+ #photography .strip{flex-wrap:wrap;justify-content:center;gap:9px}
+ #photography .strip [data-pick]{flex:0 0 16%}
+ #photography .turns{width:100%;justify-content:center;margin-top:6px}
+}
+.key-result{display:flex;align-items:center;justify-content:space-between;gap:.35em;flex-wrap:wrap;color:var(--sub);font-size:.9em;margin-top:1em}
+.key-result strong{font-size:1.33em;letter-spacing:-.03em;line-height:1.3;font-variant-numeric:tabular-nums}
+#tea .chapters{display:grid;min-height:0}
+#tea [data-leaf]{grid-area:1/1}
+#tea [data-leaf][hidden]{display:block!important;visibility:hidden;pointer-events:none}
+@media(max-width:1000px){.key-result{font-size:13px}.key-result strong{font-size:1.2em}}
 
 </style></head>
 <body>
@@ -331,11 +420,17 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
 <p>同样是<strong>新增</strong>，资源、市场与产品形态不同，矩阵、KOC 与投流的取舍完全不一样；要<strong>口碑</strong>，就把交付和售后做到用户愿意主动推荐，靠真实好评带动自然增长；要<strong>留存</strong>，就用用户分层和精细化运营找到流失前兆，把问题在流失前解决；要<strong>转化</strong>，就先拆开漏斗找掉点最大的那一环——是流量不准、定价问题，还是需求未被满足，定位症结后再逐个优化。</p></div>
 </article>
 <div class="highlights">
+<a class="empty stat photo-stat ai-stat" href="https://www.instagram.com/cherrypipi0?cnvx=dXg0aWk4NmlzYTE1" target="_blank" rel="noopener noreferrer" aria-label="AI 内容探索，多条播放破 1,000 万，均播 50 万以上。打开 Instagram 账号 cherrypipi0">
+<img loading="lazy" decoding="async" data-photo="ai" src="assets/ai.webp" alt="AI 萌宠系列视频，三条分别播放 1,365 万、194 万、123 万">
+<span class="evidence-line"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>1,365万</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>194万</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>123万</span></span>
+<b><span>多条播放破</span>1,000万</b>
+<small><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.3" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></svg>AI 内容探索 <i>·</i> 均播 50万+</small>
+<span class="ai-more"><span><strong>10万+</strong>两个月涨粉</span><span>查看 Instagram ↗</span></span></a>
+
 <button class="empty stat photo-stat koc-stat" type="button" aria-label="放大查看菲律宾 KOC 社群截图，190 位群成员，140 位活跃创作者，月产约 2,200 条内容，KOC 月播放量 3,000 万以上">
 <img loading="lazy" decoding="async" data-photo="koc" src="assets/koc.webp" alt="HelloTalk 菲律宾创作者社群"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
 <span class="evidence-line"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><circle cx="9" cy="7" r="4"/><path d="M1 21v-2a8 6 0 0 1 16 0v2M16 3a4 4 0 0 1 0 8m3 3q4 1 4 7"/></svg>190 位群成员</span></span>
 <b>3,000万+</b><small>KOC 运营 · 月播放量</small>
-<span class="koc-data"><span><strong>140 人</strong>活跃创作者</span><span><strong>2,200 条</strong>月均内容</span></span>
 </button>
 <button class="empty stat photo-stat us-stat" type="button" aria-label="放大查看美区短视频截图，41 万点赞，3,665 条评论，12.2 万分享，美区自营号月均播放量 2,000 万以上">
 <img loading="lazy" decoding="async" data-photo="usa" src="assets/usa.webp" alt="美区自营号语言交换短视频"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span>
@@ -347,12 +442,6 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
 <span class="evidence-line"><span>9 个垂类</span><span>约 4,000 条 / 月</span></span>
 <b>800 人</b><small>社群运营 · 优质创作者</small>
 </a>
-<a class="empty stat photo-stat ai-stat" href="https://www.instagram.com/cherrypipi0?cnvx=dXg0aWk4NmlzYTE1" target="_blank" rel="noopener noreferrer" aria-label="AI 内容探索，多条播放破 1,000 万，均播 50 万以上。打开 Instagram 账号 cherrypipi0">
-<img loading="lazy" decoding="async" data-photo="ai" src="assets/ai.webp" alt="AI 萌宠系列视频，三条分别播放 1,365 万、194 万、123 万">
-<span class="evidence-line"><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>1,365万</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>194万</span><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3.5 20 12 6 20.5Z"/></svg>123万</span></span>
-<b><span>多条播放破</span>1,000万</b>
-<small><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.3" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></svg>AI 内容探索 <i>·</i> 均播 50万+</small>
-</a>
 <a class="empty stat photo-stat notes" href="#rednote" aria-label="小红书个人账号，2 万以上粉丝，查看个人项目">
 <span class="note-art" aria-hidden="true"><i></i><i></i><i>小红书</i></span>
 <span class="evidence-line"><span>留学生活</span><span>设计分享</span></span>
@@ -360,44 +449,34 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
 </div></div><a class="next" href="#experience">继续下滑，看我的工作<span>↓</span></a>
 </section>
 <section id="experience">
-<div class="section-title"><small>01 / THE PRACTITIONER</small><h2>我的职业坐标</h2><p>在产品团队实习，做海外增长，也亲自开店、做账号。</p></div>
-<div class="career panel" id="hellotalk">
-<div class="career-intro">
-<div><small class="micro">01 / HELLOTALK</small>
-<h3>HelloTalk</h3><h4>增长营销管培生</h4>
-<p><strong>工作简述：</strong>HelloTalk 是一款全球最大语言学习与社交平台，累计用户 9,000 万+。本人作为增长营销管培生，负责菲律宾、美国等海外市场的自然增长，覆盖站外 KOC 运营、站内创作者社群孵化、自营号内容增长、站内裂变拉新与品牌联名，以内容策略与增长玩法驱动海外用户获取。</p></div>
-<button class="career-photo" type="button" aria-label="放大查看 HelloTalk 展位现场"><img loading="lazy" decoding="async" src="assets/hellotalk-expo.webp" alt="HelloTalk 在 BEYOND EXPO 的展位现场" width="1706" height="1280"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button>
-</div>
-<h5>主要产出：</h5>
-<ul class="outcomes">
-<li><strong>KOC 创作者运营（站外，0→1 体系搭建）：</strong>从 0 到 1 搭建 KOC「招募—分级—管理—激励」完整流程，打通站内用户池定向招募、官网常驻招募入口两大招募场景；建立 S/A/B/C/D 五级分级体系，为各层级明确创作方向、配套 hashtag（如 #语言交换 #学外语 #海外交友）与激励机制。管理活跃创作者 <strong>140 人</strong>，月度由 KOC 产出内容约 <strong>2,200 条</strong>；<strong>菲律宾日新增用户由 1,100 提升至 2,300（约 +109%）</strong>，内容 CPM 约 1.2 元，<strong>月播放量 3,000 万+</strong>。</li>
-<li id="community"><strong>站内创作者社群（0→1，站内孵化）：</strong>从 0 搭建站内创作者社群体系，按旅游、跨国情侣、语言学习、足球等 <strong>9 个垂类建群并负责群用户管理</strong>，覆盖 <strong>800 名优质创作者</strong>；以「<strong>节日打卡＋创作者勋章体系</strong>」驱动持续产出，并用 <strong>AI 自动回复</strong>承接入群引导、任务提醒与常见答疑，社群运营人力投入下降 <strong>86.9%</strong>；月均分发站内及公域内容约 <strong>4,000 条</strong>，累计播放约 <strong>1,200 万</strong>。</li>
-<li><strong>自营号增长与 AI 内容工作流：</strong>将 KOC 渠道验证跑通的爆款模板模块化拆解为可复用 Skill，调用 Seedance 生成素材、FFmpeg 自动化剪辑，支撑内容批量生产；SOP 快速复制到美区自营账号，覆盖 TikTok、Instagram、YouTube 三平台，<strong>美区月均播放 2,000 万+</strong>；探索数字人、萌宠等 AI 内容新形态，<strong>起号两月涨粉 10 万+</strong>，单条播放 50 万+，<strong>多条内容播放破 1,000 万+</strong>。</li>
-<li><strong>单功能推广与热点选题：</strong>围绕母语互补匹配、找语伴、语伴畅聊、附近的人等核心功能，拆解用户痛点并匹配达人组合与内容形式，跑通选题—产出—验收—复盘闭环，<strong>新用户功能使用率达 68.9%</strong>；搭建热点抓取系统，从 entertainment 等平台抓取全球热点，主打「全球吃瓜、娱乐本土化」视角，选题经 WhatsApp 推送至 KOC 管理群，<strong>创作者采纳率 49.8%，内容爆款率 22%</strong>。</li>
-<li><strong>站内裂变拉新与品牌联名：</strong>诊断站内信息流帖文分享按钮点击率仅 0.018%，通过站内激励引导用户分享至 WhatsApp、Messenger 等外部平台，<strong>分享点击率提升至 28.9%，该途径带来日新增约 5.2%</strong>；协同落地 HelloTalk × 世界杯，选址东京、伦敦两地合作，设计长期合作套餐，并将活动二次剪辑为社媒切片二次传播。</li>
-</ul></div>
-<div class="career panel" id="iflytek">
-<div class="career-intro">
-<div><small class="micro">02 / iFLYTEK</small>
-<h3>科大讯飞</h3><h4>产品经理实习生</h4>
-<p><strong>工作简述：</strong>负责科大讯飞 AI 学习机已购家长社群运营，覆盖 18 个社群、约 3,000 名已购家长；通过日常促活、月度快闪营与种子共创提升核心功能渗透，并组织家长 UGC 种草内容在社媒传播、将家长原声反哺产研。</p></div>
-<button class="career-photo" type="button" aria-label="放大查看科大讯飞园区"><img loading="lazy" decoding="async" src="assets/iflytek.webp" alt="秋日树叶掩映下的科大讯飞大楼" width="1290" height="1696"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button>
-</div>
-<h5>主要产出：</h5>
-<ul class="outcomes">
-<li><strong>社群矩阵与日常促活：</strong>搭建日常群、种子共创群与月度快闪营三层社群矩阵，共 <strong>18 个社群</strong>、约 <strong>3,000 名家长</strong>；以「微信群＋小程序」双端承接，小程序承载签到日历、积分累计、投票结果与「进步墙」，并配套「签到—轻投票—晒进步—积分任务」等日常玩法，社群<strong>日活率由 8.6% 提升至 21.5%</strong>。</li>
-<li><strong>VOC 闭环：</strong>累计收集家长原声<strong>约 1,000 余条</strong>，归纳出宠物陪伴、虚拟商城、心理健康等 <strong>9 类功能痛点</strong>，并协助产品经理完成定量问卷与深度访谈；据此推动 <strong>8 项需求进入需求池、5 项上线</strong>，上线后回群发「听劝公告」收集第二轮反馈。</li>
-<li><strong>AI 提效：</strong>把绑定、保修、每日任务、打卡规则等高频问题沉淀为知识库，由 AI 承接日常问答，<strong>人工重复承接耗时下降约 90%</strong>；同时调校回复语气、设置 sleep time 模拟真人作息，让家长端保持「活人感」。</li>
-<li><strong>UGC 产出：</strong>月均可统计 <strong>UGC 约 600 条</strong>，集中在四大方向——<strong>深度测评与内测反馈、快闪营打卡晒图、单功能实测、孩子进步记录</strong>，累计<strong>播放 140 万、互动率约 9.8%</strong>，月均带来<strong>新增询单约 310 人</strong>。</li>
-</ul></div>
-<div class="timeline">
-<div class="event" data-n="03">
-<article class="paper"><small class="micro">UNITED KINGDOM / 创业项目</small><h3>英国奶茶店</h3><h4>市场调研与产品开发</h4><p>把国内熟悉的配方搬到英国，当地年轻人会喜欢吗？我从一轮轮试喝开始，和顾客一起调整茶叶、奶品、配料和甜度。</p><ul><li>将试喝反馈用于门店选品和配方调整，落地实体店。</li><li>在 Facebook、Instagram 和 TikTok 上积累超过 2,000 位粉丝。</li></ul><div class="tags"><span>本地化</span><span>用户访谈</span><span>门店运营</span></div></article>
-<figure class="empty metric" style="--fill:#9f785c"><i>03</i><span class="micro">FIELD NOTE / LOCAL TASTE</span><b>2,000+</b><small>门店社媒粉丝</small></figure></div>
-<div class="event" data-n="04" id="rednote">
-<article class="paper"><small class="micro">XIAOHONGSHU / 个人项目</small><h3>小红书留学博主</h3><h4>交互设计与产品管理</h4><p>把留学时学到的设计方法写成笔记。用具体案例解释工具怎么用、项目怎么管理，也记录在英国生活的日常。</p><div class="tags"><span>设计分享</span><span>工具教程</span><span>留学生活</span></div></article>
-<figure class="empty metric" style="--fill:#8e6f7c"><i>04</i><span class="micro">FIELD NOTE / CREATOR</span><b>2万+</b><small>个人账号粉丝</small></figure></div>
-</div><a class="next" href="#works">继续下滑，看作品<span>↓</span></a>
+<div class="section-title"><small>01 / THE PRACTITIONER</small><h2>我的职业坐标</h2><p>选一个坐标，翻看我在这里做过的事。</p></div>
+<div class="waypoints" role="group" aria-label="切换职业坐标">
+<button class="jump" data-move="-1" aria-label="上一个职业坐标">←</button>
+<div class="stops"><a href="#hellotalk" data-stop="0" aria-controls="hellotalk" aria-current="true"><span>01</span>HelloTalk</a><a href="#iflytek" data-stop="1" aria-controls="iflytek" aria-current="false"><span>02</span>科大讯飞</a><a href="#tea" data-stop="2" aria-controls="tea" aria-current="false"><span>03</span>英国奶茶店</a><a href="#rednote" data-stop="3" aria-controls="rednote" aria-current="false"><span>04</span>小红书</a></div>
+<button class="jump" data-move="1" aria-label="下一个职业坐标">→</button></div>
+<div class="stations">
+<article id="hellotalk" class="station panel" data-book aria-label="HelloTalk工作经历" >
+ <div class="station-copy"><small class="micro">01 / GROWTH</small><h3>HelloTalk</h3><h4>增长营销管培生</h4>
+ <div class="topics-nav"><button data-pick="0" aria-pressed="true">概览</button><button data-pick="1" aria-pressed="false">KOC</button><button data-pick="2" aria-pressed="false">社群</button><button data-pick="3" aria-pressed="false">自营号</button><button data-pick="4" aria-pressed="false">选题</button><button data-pick="5" aria-pressed="false">裂变</button></div>
+ <div class="chapter"><p data-leaf  >HelloTalk 是一款面向全球的语言学习与社交平台，累计用户 9,000 万+。本人作为增长营销管培生，负责菲律宾、美国等海外市场的自然增长，覆盖站外 KOC 运营、站内创作者社群孵化、自营号内容增长、站内裂变拉新与品牌联名，以内容策略与增长玩法驱动海外用户获取。</p><p data-leaf hidden ><strong>KOC 创作者运营（站外，0→1 体系搭建）：</strong>从 0 到 1 搭建 KOC「招募—分级—管理—激励」完整流程，打通站内用户池定向招募、官网常驻招募入口两大招募场景；建立 S/A/B/C/D 五级分级体系，为各层级明确创作方向、配套 hashtag（如 #语言交换 #学外语 #海外交友）与激励机制。管理活跃创作者 <strong>140 人</strong>，月度由 KOC 产出内容约 <strong>2,200 条</strong>；<strong>菲律宾日新增用户由 1,100 提升至 2,300（约 +109%）</strong>，内容 CPM 约 1.2 元，<strong>月播放量 3,000 万+</strong>。</p><p data-leaf hidden id="community"><strong>站内创作者社群（0→1，站内孵化）：</strong>从 0 搭建站内创作者社群体系，按旅游、跨国情侣、语言学习、足球等 <strong>9 个垂类建群并负责群用户管理</strong>，覆盖 <strong>800 名优质创作者</strong>；以「<strong>节日打卡＋创作者勋章体系</strong>」驱动持续产出，并用 <strong>AI 自动回复</strong>承接入群引导、任务提醒与常见答疑，社群运营人力投入下降 <strong>86.9%</strong>；月均分发站内及公域内容约 <strong>4,000 条</strong>，累计播放约 <strong>1,200 万</strong>。</p><p data-leaf hidden ><strong>自营号增长与 AI 内容工作流：</strong>将 KOC 渠道验证跑通的爆款模板模块化拆解为可复用 Skill，调用 Seedance 生成素材、FFmpeg 自动化剪辑，支撑内容批量生产；SOP 快速复制到美区自营账号，覆盖 TikTok、Instagram、YouTube 三平台，<strong>美区月均播放 2,000 万+</strong>；探索数字人、萌宠等 AI 内容新形态，<strong>起号两月涨粉 10 万+</strong>，单条播放 50 万+，<strong>多条内容播放破 1,000 万+</strong>。</p><p data-leaf hidden ><strong>单功能推广与热点选题：</strong>围绕母语互补匹配、找语伴、语伴畅聊、附近的人等核心功能，拆解用户痛点并匹配达人组合与内容形式，跑通选题—产出—验收—复盘闭环，<strong>新用户功能使用率达 68.9%</strong>；搭建热点抓取系统，从 entertainment 等平台抓取全球热点，主打「全球吃瓜、娱乐本土化」视角，选题经 WhatsApp 推送至 KOC 管理群，<strong>创作者采纳率 49.8%，内容爆款率 22%</strong>。</p><p data-leaf hidden ><strong>站内裂变拉新与品牌联名：</strong>诊断站内信息流帖文分享按钮点击率仅 0.018%，通过站内激励引导用户分享至 WhatsApp、Messenger 等外部平台，<strong>分享点击率提升至 28.9%，该途径带来日新增约 5.2%</strong>；协同落地 HelloTalk × 世界杯，选址东京、伦敦两地合作，设计长期合作套餐，并将活动二次剪辑为社媒切片二次传播。</p></div>
+ <div class="turns"><button type="button" data-dir="-1" aria-label="HelloTalk上一页">←</button><span class="page-count" aria-live="polite" aria-atomic="true">01 / 06</span><button type="button" data-dir="1" aria-label="HelloTalk下一页">→</button></div></div>
+ <div class="station-media"><button class="open-shot" type="button" aria-label="放大查看，HelloTalk 在 BEYOND EXPO 的展位现场"><img src="assets/hellotalk-expo.webp" alt="HelloTalk 在 BEYOND EXPO 的展位现场" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><div class="key-result" data-result ><span>菲律宾日新增用户</span><strong>1,100 → 2,300</strong></div><div class="key-result" data-result hidden><span>KOC 月播放量</span><strong>3,000 万+</strong></div><div class="key-result" data-result hidden><span>社群运营人力投入</span><strong>减少 86.9%</strong></div><div class="key-result" data-result hidden><span>美区月均播放量</span><strong>2,000 万+</strong></div><div class="key-result" data-result hidden><span>新用户功能使用率</span><strong>68.9%</strong></div><div class="key-result" data-result hidden><span>分享点击率</span><strong>0.018% → 28.9%</strong></div></div></article>
+<article id="iflytek" class="station panel" data-book aria-label="科大讯飞工作经历" hidden>
+ <div class="station-copy"><small class="micro">02 / PRODUCT</small><h3>科大讯飞</h3><h4>产品经理实习生</h4>
+ <div class="topics-nav"><button data-pick="0" aria-pressed="true">概览</button><button data-pick="1" aria-pressed="false">社群</button><button data-pick="2" aria-pressed="false">VOC</button><button data-pick="3" aria-pressed="false">AI 提效</button><button data-pick="4" aria-pressed="false">UGC</button></div>
+ <div class="chapter"><p data-leaf  >负责科大讯飞 AI 学习机已购家长社群运营，覆盖 18 个社群、约 3,000 名已购家长；通过日常促活、月度快闪营与种子共创提升核心功能渗透，并组织家长 UGC 种草内容在社媒传播、将家长原声反哺产研。</p><p data-leaf hidden ><strong>社群矩阵与日常促活：</strong>搭建日常群、种子共创群与月度快闪营三层社群矩阵，共 <strong>18 个社群</strong>、约 <strong>3,000 名家长</strong>；以「微信群＋小程序」双端承接，小程序承载签到日历、积分累计、投票结果与「进步墙」，并配套「签到—轻投票—晒进步—积分任务」等日常玩法，社群<strong>日活率由 8.6% 提升至 21.5%</strong>。</p><p data-leaf hidden ><strong>VOC 闭环：</strong>累计收集家长原声<strong>约 1,000 余条</strong>，归纳出宠物陪伴、虚拟商城、心理健康等 <strong>9 类功能痛点</strong>，并协助产品经理完成定量问卷与深度访谈；据此推动 <strong>8 项需求进入需求池、5 项上线</strong>，上线后回群发「听劝公告」收集第二轮反馈。</p><p data-leaf hidden ><strong>AI 提效：</strong>把绑定、保修、每日任务、打卡规则等高频问题沉淀为知识库，由 AI 承接日常问答，<strong>人工重复承接耗时下降约 90%</strong>；同时调校回复语气、设置 sleep time 模拟真人作息，让家长端保持「活人感」。</p><p data-leaf hidden ><strong>UGC 产出：</strong>月均可统计 <strong>UGC 约 600 条</strong>，集中在四大方向——<strong>深度测评与内测反馈、快闪营打卡晒图、单功能实测、孩子进步记录</strong>，累计<strong>播放 140 万、互动率约 9.8%</strong>，月均带来<strong>新增询单约 310 人</strong>。</p></div>
+ <div class="turns"><button type="button" data-dir="-1" aria-label="科大讯飞上一页">←</button><span class="page-count" aria-live="polite" aria-atomic="true">01 / 05</span><button type="button" data-dir="1" aria-label="科大讯飞下一页">→</button></div></div>
+ <div class="station-media"><button class="open-shot" type="button" aria-label="放大查看，秋日树叶掩映下的科大讯飞大楼"><img src="assets/iflytek.webp" alt="秋日树叶掩映下的科大讯飞大楼" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><div class="key-result" data-result ><span>社群日活率</span><strong>8.6% → 21.5%</strong></div><div class="key-result" data-result hidden><span>已购家长</span><strong>约 3,000 人</strong></div><div class="key-result" data-result hidden><span>家长反馈推动上线</span><strong>5 项需求</strong></div><div class="key-result" data-result hidden><span>重复答疑耗时</span><strong>减少约 90%</strong></div><div class="key-result" data-result hidden><span>月均新增询单</span><strong>约 310 人</strong></div></div></article>
+<article id="tea" class="station panel" data-book aria-label="英国奶茶店开店记录" hidden>
+<div class="station-copy"><small class="micro">03 / UNITED KINGDOM</small><h3>英国奶茶店</h3><h4>市场调研与产品开发</h4>
+<div class="chapters"><div data-leaf ><h5>01　把奶茶店的海报贴上橱窗</h5><p>开店前，先让路过的人知道这儿有奶茶喝。海报贴在玻璃上，我最关心的就是，站在马路对面，能看清卖的是什么吗？</p></div><div data-leaf hidden><h5>02　教当地人做奶茶</h5><p>我把茶底、奶和配料摆上桌，教大家自己调一杯。比起直接问“好喝吗”，我更想看看，他们做第二杯的时候，会多加一点什么，又会少放一点什么。</p></div><div data-leaf hidden><h5>03　奶茶店真的开起来了</h5><p>试喝了好几轮，茶底、奶和甜度也跟着改了好几轮。等到 BUBBLE TALK 的招牌挂上去，才有了点实感。后来我也在 Facebook、Instagram 和 TikTok 上记录开店日常，攒了 2,000 多位粉丝。</p></div></div>
+<div class="tags"><span>本地化</span><span>用户访谈</span><span>门店运营</span></div>
+<p class="tea-result">门店社媒粉丝 <strong>2,000+</strong></p></div>
+<div class="album"><div class="frames"><div data-frame ><button class="open-shot" type="button" aria-label="放大查看，把奶茶店的海报贴上橱窗"><img src="assets/tea-poster.webp" alt="把奶茶店的海报贴上橱窗" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，教当地人做奶茶"><img src="assets/tea-class.webp" alt="教当地人做奶茶" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，奶茶店真的开起来了"><img src="assets/tea-shop.webp" alt="奶茶店真的开起来了" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div></div><div class="strip"><button data-pick="0" aria-label="第 1 张，把奶茶店的海报贴上橱窗" aria-pressed="true"><img alt="" src="assets/tea-poster.webp" loading="lazy"></button><button data-pick="1" aria-label="第 2 张，教当地人做奶茶" aria-pressed="false"><img alt="" src="assets/tea-class.webp" loading="lazy"></button><button data-pick="2" aria-label="第 3 张，奶茶店真的开起来了" aria-pressed="false"><img alt="" src="assets/tea-shop.webp" loading="lazy"></button><div class="turns"><button type="button" data-dir="-1" aria-label="奶茶店照片上一页">←</button><span class="page-count" aria-live="polite" aria-atomic="true">01 / 03</span><button type="button" data-dir="1" aria-label="奶茶店照片下一页">→</button></div></div></div></article>
+<article id="rednote" class="station panel" hidden>
+<div class="station-copy"><small class="micro">04 / XIAOHONGSHU</small><h3>小红书留学博主</h3><h4>交互设计与产品管理</h4><p>我把留学时学到的设计方法写成笔记。课堂上听着有点绕的概念，就拿一个具体项目，从怎么用工具到怎么分工，一步步拆开讲。偶尔也发发在英国的日常，记录一下开店和拍照的事。</p><div class="tags"><span>设计分享</span><span>工具教程</span><span>留学生活</span></div></div>
+<div class="note-cover"><small>留学笔记 / 个人账号</small><b>2万+</b><span>小红书粉丝</span></div></article></div>
+<a class="next" href="#works">继续下滑，看作品<span>↓</span></a>
 </section>
 <section id="works">
 <div class="section-title"><small>02 / THE CREATOR</small><h2>我可以做什么</h2><p>从创作者招募到跨国联名，五个在 HelloTalk 做过的项目。</p></div>
@@ -414,12 +493,19 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
 <a class="next" href="#life">继续下滑，看生活<span>↓</span></a>
 </section>
 <section id="life">
-<div class="section-title"><small>04 / BEYOND WORK</small><h2>工作之外的我</h2><p>相机、奶茶，以及写给后来人的留学笔记。</p></div>
-<div class="lives">
-<div class="life"><figure class="empty" style="--fill:#c2ced3" aria-label="摄影作品预留"></figure><article class="paper"><small class="micro">PHOTO & FILM</small><h3>摄影摄像</h3><p>在格拉斯哥大学，我担任摄影社社长。读交互设计之外，我也用镜头记录在英国的生活。</p><div class="micro">格拉斯哥大学摄影社</div></article></div>
-<div class="life"><figure class="empty" style="--fill:#e6d2bb" aria-label="奶茶店照片预留"></figure><article class="paper"><small class="micro">TEA & TASTE</small><h3>奶茶实验</h3><p>同一款茶，换种奶、少一点糖，味道能差多少？在英国开店时，这些小问题都交给来试喝的人回答。</p><div class="micro">英国 / 风味与日常</div></article></div>
-<div class="life"><figure class="empty" style="--fill:#b3c9c5" aria-label="留学生活照片预留"></figure><article class="paper"><small class="micro">NOTES & LIFE</small><h3>留学记录</h3><p>我在小红书写留学生活，也把课堂上遇到的设计概念，拆成能跟着做的案例和工具教程。</p><div class="micro">小红书 / 设计笔记</div></article></div>
-</div>
+<div class="section-title"><small>04 / BEYOND WORK</small><h2>工作之外的我</h2><p>有时候我在街上等一个画面，有时候我走过去打个招呼。</p></div>
+<article id="photography" class="panel journal" data-book aria-label="街头摄影作品">
+<div class="album"><div class="frames"><div data-frame ><button class="open-shot" type="button" aria-label="放大查看，阳光下，两个年轻人在街头交谈"><img src="assets/street-light.webp" alt="阳光下，两个年轻人在街头交谈" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，戴着耳机、手里拿着伞的路人"><img src="assets/street-headphones.webp" alt="戴着耳机、手里拿着伞的路人" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，沿着楼梯走，影子落在玻璃上"><img src="assets/street-stairs.webp" alt="沿着楼梯走，影子落在玻璃上" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，街角，靠墙看手机的行人"><img src="assets/street-shadow.webp" alt="街角，靠墙看手机的行人" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，回头的一瞬间，身后是红色的士"><img src="assets/street-look.webp" alt="回头的一瞬间，身后是红色的士" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div></div><div class="strip"><button data-pick="0" aria-label="第 1 张，阳光下，两个年轻人在街头交谈" aria-pressed="true"><img alt="" src="assets/street-light.webp" loading="lazy"></button><button data-pick="1" aria-label="第 2 张，戴着耳机、手里拿着伞的路人" aria-pressed="false"><img alt="" src="assets/street-headphones.webp" loading="lazy"></button><button data-pick="2" aria-label="第 3 张，沿着楼梯走，影子落在玻璃上" aria-pressed="false"><img alt="" src="assets/street-stairs.webp" loading="lazy"></button><button data-pick="3" aria-label="第 4 张，街角，靠墙看手机的行人" aria-pressed="false"><img alt="" src="assets/street-shadow.webp" loading="lazy"></button><button data-pick="4" aria-label="第 5 张，回头的一瞬间，身后是红色的士" aria-pressed="false"><img alt="" src="assets/street-look.webp" loading="lazy"></button><div class="turns"><button type="button" data-dir="-1" aria-label="摄影作品上一页">←</button><span class="page-count" aria-live="polite" aria-atomic="true">01 / 05</span><button type="button" data-dir="1" aria-label="摄影作品下一页">→</button></div></div></div>
+<div class="journal-text"><small class="micro">PHOTO &amp; FILM</small><h3>摄影摄像</h3>
+<p>我算是个器材爱好者。聊起索尼的对焦、富士的色彩、理光能不能塞进裤兜，我能聊半天。真到出门的时候，我就开始纠结了。“今天背这么重，值吗？”</p>
+<p>在格拉斯哥大学当摄影社社长那会儿，我就喜欢带着相机到处走。有人抬头，有人刚好回头，还有人走上楼梯，影子先一步映在玻璃上。碰上这么一瞬间，就觉得，嗯，今天没白背。拍视频的时候，我也喜欢多录几秒，把街上的人声和脚步声一起带回来。</p>
+<div class="tags"><span>索尼</span><span>富士</span><span>理光</span></div></div>
+</article>
+<article id="interview" class="panel journal">
+<div class="journal-text"><small class="micro">STREET INTERVIEWS</small><h3>社牛达人</h3>
+<p>我经常给自己出个小挑战，带上相机去街上找陌生人聊天。最难的往往是开口问那句“打扰一下，能跟你聊两分钟吗？”碰上人家赶时间，就说声谢谢，接着找下一位。</p>
+<p>我还运营了一个街访账号，叫<strong>「社交上的老外」</strong>。比如拿一包中国零食，请没吃过的外国朋友尝一口。比起问一句“好吃吗”，我更想追问：“这个味道像不像你小时候吃过的什么零食？”聊到这儿，话题就跑开了。偏偏这段最有意思。</p></div>
+<div class="interview-shot"><button class="open-shot" type="button" aria-label="放大查看，街访现场，第一次尝中国零食"><img src="assets/interview.webp" alt="街访现场，第一次尝中国零食" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div></article>
 <a class="next" href="#education">继续下滑，看我的教育背景<span>↓</span></a>
 </section>
 <section id="education">
@@ -444,7 +530,7 @@ dialog:has(.proof img[src^="assets/hellotalk"]),dialog:has(.proof img[src^="asse
 </div></section>
 <footer><a class="micro" href="#top">HOWIE TIAN　 / 　回到顶部 ↑</a></footer>
 </main>
-<dialog aria-labelledby="projectName"><form method="dialog"><button class="round" aria-label="关闭项目">×</button></form><article></article></dialog>
+<dialog aria-labelledby="projectName"><form method="dialog"><button class="round" aria-label="关闭">×</button></form><article></article></dialog>
 <div id="msg" role="status"></div>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],num=n=>String(n).padStart(2,'0');
@@ -484,7 +570,96 @@ function showProof(card,title,stats){
 }
 $('.koc-stat').onclick=e=>showProof(e.currentTarget,'菲律宾 KOC 创作者社群','群成员 190 位');
 $('.us-stat').onclick=e=>showProof(e.currentTarget,'美区自营号 · 单条视频','41 万赞　3,665 条评论　2.6 万收藏　12.2 万分享');
-all('.career-photo').forEach(button=>button.onclick=()=>showProof(button,button.querySelector('img').alt,''));
+;(()=>{
+ const stations=all('.station'),stops=all('[data-stop]'),nav=$('.waypoints'),books=new Map();
+ const wrap=(i,n)=>(i+n)%n;
+ let active=0,viewer=null;
+ function moveByKey(e,action){
+   if(e.altKey||e.ctrlKey||e.metaKey||!['ArrowRight','ArrowLeft'].includes(e.key))return;
+   e.preventDefault();action(e.key==='ArrowRight'?1:-1)
+ }
+ function swipe(area,action){
+   let start=null;
+   area.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+   area.addEventListener('touchend',e=>{
+     if(!start)return;
+     const x=e.changedTouches[0].clientX-start.clientX,y=e.changedTouches[0].clientY-start.clientY;
+     start=null;
+     if(Math.abs(x)>44&&Math.abs(x)>1.6*Math.abs(y))action(x<0?1:-1);
+   },{passive:true})
+ }
+ function renderViewer(){
+   const image=viewer.frames[viewer.index].querySelector('img'),proof=$('.proof');
+   proof.querySelector('img').src=image.src;
+   proof.querySelector('img').alt=proof.querySelector('h3').textContent=image.alt;
+   proof.querySelector('.page-count').textContent=viewer.count.textContent
+ }
+ all('[data-book]').forEach(book=>{
+   const find=q=>[...book.querySelectorAll(q)],picks=find('[data-pick]'),leaves=find('[data-leaf]'),frames=find('[data-frame]'),results=find('[data-result]');
+   const state={frames,index:0,count:book.querySelector('.page-count'),select(i){
+     this.index=wrap(i,picks.length);
+     [frames,leaves,results].forEach(list=>list.forEach((el,n)=>el.hidden=n!==this.index));
+     picks.forEach((el,n)=>el.setAttribute('aria-pressed',n===this.index));
+     this.count.textContent=num(this.index+1)+' / '+num(picks.length);
+     if(viewer===this)renderViewer();
+   },step(dir){this.select(this.index+dir)}};
+   books.set(book,state);
+   picks.forEach((btn,i)=>btn.onclick=()=>state.select(i));
+   find('[data-dir]').forEach(btn=>btn.onclick=()=>state.step(Number(btn.dataset.dir)));
+   book.addEventListener('keydown',e=>moveByKey(e,dir=>{
+     state.step(dir);
+     if(e.target.closest('[data-pick]'))picks[state.index].focus({preventScroll:true});
+     if(e.target.closest('[data-frame]'))frames[state.index].querySelector('button').focus({preventScroll:true})
+   }));
+   swipe(book,dir=>state.step(dir))
+ });
+ all('.open-shot').forEach(btn=>btn.onclick=()=>{
+   showProof(btn,btn.querySelector('img').alt,'');
+   if(!btn.closest('[data-frame]'))return;
+   viewer=books.get(btn.closest('[data-book]'));
+   const controls=btn.closest('.album').querySelector('.turns').cloneNode(true);
+   controls.querySelectorAll('button').forEach(el=>el.onclick=()=>viewer.step(+el.dataset.dir));
+   $('.proof').append(controls)
+ });
+ modal.addEventListener('close',()=>{
+   if(viewer)viewer.frames[viewer.index].querySelector('button').focus({preventScroll:true});
+   viewer=null
+ });
+ modal.addEventListener('keydown',e=>{if(viewer)moveByKey(e,d=>viewer.step(d))});
+ swipe(modal,d=>viewer?.step(d));
+ function activate(i,update=false){
+   active=wrap(i,stations.length);
+   stations.forEach((s,n)=>s.hidden=n!==active);
+   stops.forEach((el,n)=>el.setAttribute('aria-current',n===active));
+   if(update)history.replaceState(null,'',stops[active].hash);
+ }
+ stops.forEach((link,i)=>link.onclick=e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();activate(i,true)
+ });
+ all('[data-move]').forEach(btn=>btn.onclick=()=>activate(active+Number(btn.dataset.move),true));
+ nav.addEventListener('keydown',e=>moveByKey(e,d=>{activate(active+d,true);stops[active].focus({preventScroll:true})}));
+ swipe(nav,d=>activate(active+d,true));
+ function route(initial=false){
+   const dest=location.hash;
+   const index=dest==='#community'?0:stops.findIndex(a=>a.hash===dest);
+   if(index<0)return;
+   activate(index);
+   if(dest==='#community')books.get(stations[0]).select(2);
+   nav.scrollIntoView({block:'start',behavior:initial?'instant':'auto'})
+ }
+ window.addEventListener('hashchange',()=>route());
+ if(location.hash){
+   route(true);
+   window.addEventListener('pageshow',()=>requestAnimationFrame(()=>route(true)),{once:true});
+ }
+ all('.highlights a[href^="#"]').forEach(a=>a.onclick=e=>{
+    if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+     e.preventDefault();if(location.hash!==a.hash)history.pushState(null,'',a.hash);route()
+    }
+ });
+})();
+
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
 const skills=[
 ['懂本地用户','LOCAL<br>INSIGHT','从当地人愿意喝什么、分享什么开始。',['用户访谈','口味测试','文化观察','选题策划'],['英国顾客试喝','茶底与甜度调整','三国市场运营','热点本土化'],'在英国，口味由一轮轮试喝决定。在社交平台上，则让当地创作者告诉我哪些话题值得讲。'],
