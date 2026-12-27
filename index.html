@@ -373,7 +373,7 @@ dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
 #tea [data-leaf][hidden]{display:block!important;visibility:hidden;pointer-events:none}
 @media(max-width:1000px){.key-result{font-size:13px}.key-result strong{font-size:1.2em}}
 #works{width:var(--w)}#works .section-title{width:100%;text-align:center}
-.project-book{touch-action:pan-y pinch-zoom;padding:clamp(20px,3vw,48px)}
+.project-book{scroll-margin-top:85px;touch-action:pan-y pinch-zoom;padding:clamp(20px,3vw,48px)}
 .project-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:var(--rim);padding-bottom:1.2em}
 .project-nav .topics-nav{border:none;padding:0}.project-nav .topics-nav button{font-size:.95em}
 .project-page{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;align-items:center;padding-top:clamp(22px,3vw,46px)}
@@ -502,13 +502,13 @@ dialog:has(.proof img[src^="assets/growth.png"]){width:min(96vw,1180px);max-widt
 </section>
 <section id="works">
 <div class="section-title"><small>02 / SIDE PROJECTS</small><h2>我还能做什么</h2></div>
-<div class="project-book panel" data-book role="region" aria-label="个人作品"><div class="project-nav"><div class="topics-nav"><button data-pick aria-pressed="true">vibe coding</button><button data-pick aria-pressed="false">Cutform Skill</button></div><div class="turns"><button data-dir="-1" aria-label="上一件作品">←</button><span class="page-count" aria-live="polite">01 / 02</span><button data-dir="1" aria-label="下一件作品">→</button></div></div>
+<div id="cutform" class="project-book panel" data-book role="region" aria-label="个人作品"><div class="project-nav"><div class="topics-nav"><button data-pick aria-pressed="true">vibe coding</button><button data-pick aria-pressed="false">自研发skill</button></div><div class="turns"><button data-dir="-1" aria-label="上一件作品">←</button><span class="page-count" aria-live="polite">01 / 02</span><button data-dir="1" aria-label="下一件作品">→</button></div></div>
 <article class="project-page" data-leaf>
 <button type="button" class="open-shot" aria-label="放大查看 vibe coding 的热点内容页"><img loading="lazy" src="assets/growth.png?v=spotlight26" width="2160" height="1659" alt="vibe coding · 全球娱乐热点精选"><span class="expand" aria-hidden="true">⛶</span></button>
 <div><small class="micro">01 / AI Content Automation</small><h3>vibe coding</h3><p>深度将 AI 应用于内容生产全流程：通过 Vibe Coding 独立搭建内容中台，运用 AI 自动化完成多平台热点抓取、按来源/国家/内容类型的结构化整理与一句话摘要生成；在选定选题与角度后，由 AI 批量生成视频，将原本依赖人工的选题与生产环节全面自动化，显著提升多账号运营效率。</p></div></article>
 <article class="project-page" data-leaf hidden>
-<a class="skill-demo" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="assets/cutform.svg" alt="在 GitHub 查看 Cutform AI 视频剪辑 Skill"></a>
-<div><small class="micro">02 / AI Video Editing Skill</small><h3>Cutform</h3><p>刷到一条喜欢的视频，想知道换成自己的产品该怎么拍？把参考视频交给 Cutform，填上产品名和卖点，就能按原片节奏生成分镜脚本和字幕。</p><a class="btn" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer">在 GitHub 查看 Skill ↗</a></div></article></div>
+<a class="skill-demo" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="assets/cutform.svg" alt="在 GitHub 查看自研发skill（Cutform 视频复刻）"></a>
+<div><small class="micro">02 / AI Video Editing Skill</small><h3>自研发skill</h3><p>自研视频复刻 Skill——AI 拆解爆款视频的节奏与结构，输入产品卖点即可生成对应的视频，实现优质内容的快速迁移与再生产</p><a class="btn" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer">在 GitHub 查看 Skill ↗</a></div></article></div>
 <a class="next" href="#skills">继续下滑，看看技能<span>↓</span></a>
 </section>
 <section id="skills">
@@ -621,6 +621,10 @@ $('.us-stat').onclick=e=>showProof(e.currentTarget,'美区自营号 · 单条视
      [frames,leaves,results].forEach(list=>list.forEach((el,n)=>el.hidden=n!==this.index));
      picks.forEach((el,n)=>el.setAttribute('aria-pressed',n===this.index));
      this.count.textContent=num(this.index+1)+' / '+num(picks.length);
+     if(book.id==='cutform' && (location.hash==='#works'||location.hash==='#cutform')){
+       const hash=this.index===1?'#cutform':'#works';
+       if(location.hash!==hash)history.replaceState(null,'',hash);
+     }
      if(viewer===this)renderViewer();
    },step(dir){this.select(this.index+dir)}};
    books.set(book,state);
@@ -662,6 +666,12 @@ $('.us-stat').onclick=e=>showProof(e.currentTarget,'美区自营号 · 单条视
  swipe(nav,d=>activate(active+d,true));
  function route(initial=false){
    const dest=location.hash;
+   if(dest==='#cutform'||dest==='#works'){
+     const projects=document.getElementById('cutform');
+     books.get(projects).select(dest==='#cutform'?1:0);
+     if(dest==='#cutform')projects.scrollIntoView({block:'start',behavior:initial?'instant':'auto'});
+     return;
+   }
    const index=dest==='#community'?0:stops.findIndex(a=>a.hash===dest);
    if(index<0)return;
    activate(index);
