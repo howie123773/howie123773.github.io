@@ -372,7 +372,24 @@ dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
 #tea [data-leaf]{grid-area:1/1}
 #tea [data-leaf][hidden]{display:block!important;visibility:hidden;pointer-events:none}
 @media(max-width:1000px){.key-result{font-size:13px}.key-result strong{font-size:1.2em}}
-
+#works{width:var(--w)}#works .section-title{width:100%;text-align:center}
+.project-book{touch-action:pan-y pinch-zoom;padding:clamp(20px,3vw,48px)}
+.project-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:var(--rim);padding-bottom:1.2em}
+.project-nav .topics-nav{border:none;padding:0}.project-nav .topics-nav button{font-size:.95em}
+.project-page{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;align-items:center;padding-top:clamp(22px,3vw,46px)}
+.project-page>*{min-width:0}.project-page h3{margin:.2em 0 .4em;font-size:clamp(27px,2.4vw,41px)}
+.project-page p+p,.project-page .btn,#rednote p+p{margin-top:1em}
+.project-page .open-shot,.skill-demo{display:block;box-shadow:0 .5em 2em #4023171c;overflow:hidden;border-radius:14px;background:white}
+.project-page img,.street-link img{width:100%;height:auto;display:block}
+#rednote{grid-template-columns:1fr 1.2fr;touch-action:auto}#interview{touch-action:auto}
+.film{margin:0;min-width:0}.film.interview-shot{margin:auto}
+.film video,.street-link{display:block;width:100%;background:#1e1a1a;border-radius:var(--r);overflow:hidden}
+.film video{aspect-ratio:16/9;object-fit:contain}.interview-shot video{aspect-ratio:9/16}
+.film figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:.82em;gap:.4em;margin-top:.7em;color:var(--sub)}
+.film figcaption a{color:var(--accent);font-weight:600}.street-link{position:relative}.street-link span{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);border-radius:30px;background:#211e1be8;padding:.66em 1.25em;color:#fff;white-space:nowrap;font-size:14px}
+.archive>*{min-width:0}.archive{overflow-wrap:anywhere}
+@media(max-width:760px){.project-page,#rednote{grid-template-columns:1fr;gap:20px}.project-book{padding:16px}.project-nav .turns{margin:auto}.project-nav .topics-nav{justify-content:center;margin:auto}.project-nav .topics-nav button{font-size:13px}.project-page{padding-top:16px}.archive .evidence{grid-column:1/-1}.project-page h3{font-size:26px}}
+#works{--accent:#864d71;--rim:1px solid #81566038;--r:clamp(14px,1.35vw,23px)}
 </style></head>
 <body>
 <main>
@@ -444,7 +461,7 @@ dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
 </a>
 <a class="empty stat photo-stat notes" href="#rednote" aria-label="小红书个人账号，2 万以上粉丝，查看个人项目">
 <span class="note-art" aria-hidden="true"><i></i><i></i><i>小红书</i></span>
-<span class="evidence-line"><span>留学生活</span><span>设计分享</span></span>
+<span class="evidence-line"><span>科技实验</span><span>日常分享</span></span>
 <b>2万+</b><small>小红书个人账号 · 粉丝</small></a>
 </div></div><a class="next" href="#experience">继续下滑，看我的工作<span>↓</span></a>
 </section>
@@ -474,14 +491,19 @@ dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
 <p class="tea-result">门店社媒粉丝 <strong>2,000+</strong></p></div>
 <div class="album"><div class="frames"><div data-frame ><button class="open-shot" type="button" aria-label="放大查看，把奶茶店的海报贴上橱窗"><img src="assets/tea-poster.webp" alt="把奶茶店的海报贴上橱窗" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，教当地人做奶茶"><img src="assets/tea-class.webp" alt="教当地人做奶茶" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div><div data-frame hidden><button class="open-shot" type="button" aria-label="放大查看，奶茶店真的开起来了"><img src="assets/tea-shop.webp" alt="奶茶店真的开起来了" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div></div><div class="strip"><button data-pick="0" aria-label="第 1 张，把奶茶店的海报贴上橱窗" aria-pressed="true"><img alt="" src="assets/tea-poster.webp" loading="lazy"></button><button data-pick="1" aria-label="第 2 张，教当地人做奶茶" aria-pressed="false"><img alt="" src="assets/tea-class.webp" loading="lazy"></button><button data-pick="2" aria-label="第 3 张，奶茶店真的开起来了" aria-pressed="false"><img alt="" src="assets/tea-shop.webp" loading="lazy"></button><div class="turns"><button type="button" data-dir="-1" aria-label="奶茶店照片上一页">←</button><span class="page-count" aria-live="polite" aria-atomic="true">01 / 03</span><button type="button" data-dir="1" aria-label="奶茶店照片下一页">→</button></div></div></div></article>
 <article id="rednote" class="station panel" hidden>
-<div class="station-copy"><small class="micro">04 / XIAOHONGSHU</small><h3>小红书留学博主</h3><h4>交互设计与产品管理</h4><p>我把留学时学到的设计方法写成笔记。课堂上听着有点绕的概念，就拿一个具体项目，从怎么用工具到怎么分工，一步步拆开讲。偶尔也发发在英国的日常，记录一下开店和拍照的事。</p><div class="tags"><span>设计分享</span><span>工具教程</span><span>留学生活</span></div></div>
-<div class="note-cover"><small>留学笔记 / 个人账号</small><b>2万+</b><span>小红书粉丝</span></div></article></div>
+<div class="station-copy"><small class="micro">04 / XIAOHONGSHU</small><h3>小红书博主</h3><h4>科技宅的日常</h4><p>我喜欢折腾 Arduino。做了个交互音乐控制器，就想拍下来给大家看看。平时碰到好玩的科技小玩意儿，我也会顺手录一段，分享自己是怎么折腾的。</p><p>偶尔也发发开店、拍照的日常。我还帮一对中外夫妻朋友做内容策划，听他们聊生活里各自觉得理所当然、对方却一脸问号的小事，再一起琢磨怎么拍。</p><div class="tags"><span>Arduino</span><span>日常分享</span><span>中外夫妻策划</span></div></div>
+<figure class="film"><video playsinline controls preload="metadata" aria-label="交互音乐控制器演示" src="assets/controller.mp4#t=0.1"></video><figcaption>交互音乐控制器<a href="https://www.xiaohongshu.com/explore/66cc5e44000000001d03aea2" target="_blank" rel="noopener noreferrer">小红书原帖 ↗</a></figcaption></figure></article></div>
 <a class="next" href="#works">继续下滑，看作品<span>↓</span></a>
 </section>
 <section id="works">
-<div class="section-title"><small>02 / THE CREATOR</small><h2>我可以做什么</h2><p>从创作者招募到跨国联名，五个在 HelloTalk 做过的项目。</p></div>
-<div class="controls"><span id="progress">左右滑动查看更多　01 / 05</span><div class="buttons"><button class="round" aria-label="上一件作品" id="prev">←</button><button class="round" aria-label="下一件作品" id="forward">→</button></div></div>
-<div class="track" aria-label="作品轮播" role="region" tabindex="0"></div><div class="dots" aria-label="选择作品"></div>
+<div class="section-title"><small>02 / SIDE PROJECTS</small><h2>我还能做什么</h2></div>
+<div class="project-book panel" data-book role="region" aria-label="个人作品"><div class="project-nav"><div class="topics-nav"><button data-pick aria-pressed="true">Vibe Coding</button><button data-pick aria-pressed="false">Cutform Skill</button></div><div class="turns"><button data-dir="-1" aria-label="上一件作品">←</button><span class="page-count" aria-live="polite">01 / 02</span><button data-dir="1" aria-label="下一件作品">→</button></div></div>
+<article class="project-page" data-leaf>
+<button type="button" class="open-shot" aria-label="放大查看内容增长中台截图"><img loading="lazy" src="assets/growth.png" width="1440" height="790" alt="LINE 增长中台 · 视频下载界面"><span class="expand" aria-hidden="true">⛶</span></button>
+<div><small class="micro">01 / Vibe Coding</small><h3>内容增长中台</h3><p>做海外内容时，我每天都要翻好几个平台找热点。好不容易挑中一个选题，还得给不同账号各做一版。</p><p>我用 Vibe Coding 做了个中台，让它自动抓取热点。我来挑选题、定角度，再用它批量生产内容。</p></div></article>
+<article class="project-page" data-leaf hidden>
+<a class="skill-demo" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="assets/cutform.svg" alt="在 GitHub 查看 Cutform AI 视频剪辑 Skill"></a>
+<div><small class="micro">02 / AI Video Editing Skill</small><h3>Cutform</h3><p>刷到一条喜欢的视频，想知道换成自己的产品该怎么拍？把参考视频交给 Cutform，填上产品名和卖点，就能按原片节奏生成分镜脚本和字幕。</p><a class="btn" href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener noreferrer">在 GitHub 查看 Skill ↗</a></div></article></div>
 <a class="next" href="#skills">继续下滑，看看技能<span>↓</span></a>
 </section>
 <section id="skills">
@@ -503,9 +525,9 @@ dialog:has(.proof .turns){width:min(94vw,960px);max-width:94vw}
 </article>
 <article id="interview" class="panel journal">
 <div class="journal-text"><small class="micro">STREET INTERVIEWS</small><h3>社牛达人</h3>
-<p>我经常给自己出个小挑战，带上相机去街上找陌生人聊天。最难的往往是开口问那句“打扰一下，能跟你聊两分钟吗？”碰上人家赶时间，就说声谢谢，接着找下一位。</p>
-<p>我还运营了一个街访账号，叫<strong>「社交上的老外」</strong>。比如拿一包中国零食，请没吃过的外国朋友尝一口。比起问一句“好吃吗”，我更想追问：“这个味道像不像你小时候吃过的什么零食？”聊到这儿，话题就跑开了。偏偏这段最有意思。</p></div>
-<div class="interview-shot"><button class="open-shot" type="button" aria-label="放大查看，街访现场，第一次尝中国零食"><img src="assets/interview.webp" alt="街访现场，第一次尝中国零食" loading="lazy" decoding="async"><span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button></div></article>
+<p>我常给自己出个小挑战：带上相机，上街找陌生人聊天。不为别的，就为练胆，让自己一直保持在“e人”状态。</p>
+<p><strong>「社交上的老外」</strong></p><p>这是我运营的街访账号。比如拿一包中国零食，请没吃过的外国朋友尝一口——比起只问一句“好吃吗”，我会继续追问：“来量化一下吧，满分10分打几分？”</p></div>
+<figure class="film interview-shot"><a class="street-link" href="https://www.xiaohongshu.com/explore/666100590000000006005dd1" target="_blank" rel="noopener noreferrer"><img src="assets/interview.webp" alt="街访，第一次尝试大虾面" loading="lazy" width="484" height="844"><span>在小红书看街访 ↗</span></a></figure></article>
 <a class="next" href="#education">继续下滑，看我的教育背景<span>↓</span></a>
 </section>
 <section id="education">
@@ -539,28 +561,15 @@ function menu(open){$('#nav').classList.toggle('show',open);$('.menu').setAttrib
 $('.menu').onclick=()=>menu(!$('#nav').classList.contains('show'));
 document.addEventListener('click',e=>{if(!e.target.closest('.menu'))menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
-const works=[
-['CREATOR OPERATIONS','从零搭建创作者网络','在菲律宾，把产品里的活跃用户变成能持续分享语言学习故事的创作者。','140 位活跃创作者','我在站内定向邀请活跃用户，并在官网设置长期招募入口。招募之后，按 S、A、B、C、D 五个等级匹配创作方向、话题标签和激励。','围绕语言交换、学外语、海外交友等主题，创作者每月产出约 2,200 条内容，月播放量超过 3,000 万，CPM 约 1.2 元。菲律宾日新增用户由 1,100 提升到 2,300。'],
-['AI CONTENT STUDIO','把爆款拆成创作模板','从 KOC 内容中寻找有用的叙事结构，把它们用在美国市场的自营账号上。','月均播放 2,000 万+','把验证过的脚本结构和剪辑步骤做成可复用的 Skill，调用 Seedance 生成素材，再交给 FFmpeg 批量剪辑。','团队把这套流程用在 TikTok、Instagram 和 YouTube，尝试数字人、萌宠等内容。新账号两个月涨粉超过 10 万，多条内容播放量突破 1,000 万。'],
-['PRODUCT STORYTELLING','用真实场景介绍功能','围绕语言交换中最常见的困扰，为母语互补匹配、找语伴、语伴畅聊和附近的人等功能设计内容。','新用户功能使用率 68.9%','有人找不到合适的语伴，有人想和附近的母语者练口语。我根据场景选择达人组合和内容形式。','从选题、制作到验收和复盘，持续跟踪用户看到内容后是否真正使用功能。新用户功能使用率达到 68.9%。'],
-['TREND RESEARCH','让全球热点变成本地选题','每天把各市场的娱乐热点整理成创作者可以直接使用的选题，发到 WhatsApp 群。','选题采纳率 49.8%','同一条娱乐新闻，在不同市场有不同的讨论角度。我搭建热点收集系统，把全球话题按当地语境整理，再推送给创作者。','通过选题采纳率和发布后的内容表现筛选方向。创作者采纳率达到 49.8%，内容爆款率达到 22%。'],
-['SHARING & PARTNERSHIPS','让分享带来新用户','从站内信息流的分享按钮，到东京和伦敦的世界杯主题活动，探索内容的二次传播。','分享点击率 28.9%','信息流分享按钮的点击率起初只有 0.018%。加入站内激励后，用户更愿意向 WhatsApp、Messenger 上的朋友分享帖子。点击率提升至 28.9%，该渠道贡献约 5.2% 的日新增用户。','参与 HelloTalk × 世界杯活动，协同东京和伦敦两地选址、设计长期合作套餐，再把线下活动剪成适合社交平台传播的短视频。']
-];
-const track=$('.track'),modal=$('dialog');
-works.forEach(([en,title,desc,result],i)=>{
-track.insertAdjacentHTML('beforeend','<div class="slide panel"><div class="art"><span>'+num(i+1)+'</span><figure class="empty" style="--fill:#f1ebe8" aria-label="项目图片预留"></figure></div><article><small class="micro">'+en+'</small><h3>'+title+'</h3><p>'+desc+'</p><strong>'+result+'</strong><button class="btn" data-work="'+i+'">打开作品 ↗</button></article></div>');
-$('.dots').insertAdjacentHTML('beforeend','<button aria-label="第 '+(i+1)+' 件作品" data-to="'+i+'"></button>')
+const modal=$('dialog');
+const players=all('video');
+const autoPause='IntersectionObserver' in window ? new IntersectionObserver(entries=>{for(const e of entries)if(!e.isIntersecting)e.target.pause()}) : null;
+players.forEach(player=>{
+  autoPause?.observe(player);
+  player.addEventListener('play',()=>players.forEach(other=>{if(other!==player)other.pause()}));
 });
-let current=0;
-function select(n){
-current=n;$('#progress').textContent='左右滑动查看更多　'+num(n+1)+' / 05';all('.dots button').forEach((b,i)=>b.setAttribute('aria-current',n===i?'true':'false'));
-}
-const slides=all('.slide');
-function go(n){n=(n+works.length)%works.length;select(n);const c=slides[n].getBoundingClientRect(),p=track.getBoundingClientRect();track.scrollBy({left:c.left-p.left+c.width/2-p.width/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}
-select(0);$('#prev').onclick=()=>go(current-1);$('#forward').onclick=()=>go(current+1);all('[data-to]').forEach(b=>b.onclick=()=>go(+b.dataset.to));
-track.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();go(current+(e.key==='ArrowRight'?1:-1))}};
-track.addEventListener('scroll',()=>{const step=slides[1].offsetLeft-slides[0].offsetLeft;if(step)select(Math.max(0,Math.min(works.length-1,Math.round(track.scrollLeft/step))))},{passive:true});
-all('[data-work]').forEach(b=>b.onclick=()=>{const [en,title,desc,result,a,c]=works[b.dataset.work];$('dialog article').innerHTML='<small class="micro">'+en+'</small><h3 id="projectName">'+title+'</h3><p>'+a+'</p><p>'+c+'</p><strong style="color:#884d74">'+result+'</strong>';modal.showModal();modal.scrollTop=0});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)players.forEach(player=>player.pause())});
+
 function showProof(card,title,stats){
  const container=$('dialog article');
  container.innerHTML='<div class="proof"><h3 id="projectName">'+title+'</h3><p>'+stats+'</p></div>';
@@ -629,7 +638,7 @@ $('.us-stat').onclick=e=>showProof(e.currentTarget,'美区自营号 · 单条视
  swipe(modal,d=>viewer?.step(d));
  function activate(i,update=false){
    active=wrap(i,stations.length);
-   stations.forEach((s,n)=>s.hidden=n!==active);
+   stations.forEach((s,n)=>{s.hidden=n!==active;if(s.hidden)s.querySelector('video')?.pause()});
    stops.forEach((el,n)=>el.setAttribute('aria-current',n===active));
    if(update)history.replaceState(null,'',stops[active].hash);
  }

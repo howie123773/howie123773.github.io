@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+<title>Cutform · 复刻视频节奏，把露营 Vlog 改成相机广告</title>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#488a90"/><stop offset=".64" stop-color="#ffc389"/><stop offset="1" stop-color="#ec7245"/></linearGradient>
+ <linearGradient id="eve" x2="0" y2="1"><stop stop-color="#0b1832"/><stop offset="1" stop-color="#338095"/></linearGradient>
+ <g id="ridge">
+ <path d="M0 167L74 136 111 146 190 61 219 96 228 91 310 161 420 137 550 162V222H0Z" fill="#865764"/>
+ <path d="M139 116L190 61 178 90 181 97 158 106 166 98Z M190 61L219 96 228 91 252 124 224 107 217 111Z" fill="#ffe5be"/>
+ <path d="M0 147L62 151 98 177 132 168 196 182 260 162 323 178 372 167 452 135 508 139 550 117V240H0Z" fill="#314a53"/>
+ <path d="M0 188H550V240H0Z" fill="#cf986b"/>
+ <path d="M0 194L96 214 139 238 292 222 361 246 468 226 550 190V296H0Z" fill="#112f31"/>
+ <path d="M29 242V96L8 158H17L0 193H14L0 227H58L43 190H55L39 158H46Z M492 230V120L466 178H477L458 207H468L454 236H526L510 200H522L502 174H511Z" fill="#102e32"/>
+ </g>
+ <clipPath id="screen"><rect width="550" height="296" rx="12"/></clipPath>
+</defs>
+<rect width="1100" height="440" rx="24" fill="#f5f5ef"/>
+<g fill="#142523"><path d="M56 61h15L59 94H44ZM77 61h15L80 94H65Z" fill="#fa572e"/><text x="100" y="90" font-size="34" letter-spacing="-1" font-weight="800">Cutform</text>
+<text x="48" y="163" font-size="38" font-weight="720">复刻视频节奏</text>
+<text x="48" y="207" font-size="20">把露营 Vlog 改成你的相机广告</text>
+<g font-size="17"><text x="48" y="292">01　选择想模仿的短视频</text><text x="48" y="329">02　用文字输入产品名和卖点</text><text x="48" y="366">03　预览模拟短片，导出字幕</text></g></g>
+<rect x="32" y="270" width="5" height="26" fill="#fb572e"><animate attributeName="y" values="270;307;344;270" keyTimes="0;0.3;0.68;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect>
+<g transform="translate(462 47)">
+<rect width="584" height="346" rx="17" fill="#16211f"/>
+<g transform="translate(17 16)" clip-path="url(#screen)">
+<rect width="550" height="296" fill="url(#sky)"/><circle cx="358" cy="95" r="59" fill="#fff1bf"/><use href="#ridge"/>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.32;0.65;0.69;1" dur="9s" repeatCount="indefinite"/>
+<rect width="550" height="296" fill="#102623" fill-opacity=".65"/>
+<rect x="99" y="54" width="352" height="191" rx="16" fill="#f7f7f2"/>
+<text x="121" y="98" font-size="21" font-weight="700" fill="#152622">你的产品叫什么？</text>
+<rect x="121" y="117" width="308" height="45" rx="7" fill="white" stroke="#fc572d"/>
+<text x="135" y="146" font-size="18" fill="#152622">山野相机<animate attributeName="opacity" values="0;1;1" keyTimes="0;0.42;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>
+<rect x="326" y="182" width="103" height="40" rx="7" fill="#fc572d"/><text x="344" y="208" font-size="16" fill="#172522">下一步 →</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.7;0.96;1" dur="9s" repeatCount="indefinite"/>
+<rect width="550" height="296" fill="url(#eve)"/><circle cx="347" cy="64" r="26" fill="#fff7cb"/><circle cx="336" cy="55" r="25" fill="#17344a"/>
+<use href="#ridge"/><rect width="550" height="296" fill="#00182a" opacity=".4"/>
+<text x="275" y="152" text-anchor="middle" font-size="38" font-weight="750" fill="white">山野相机</text>
+<text x="275" y="186" text-anchor="middle" font-size="17" fill="white">一键记录星空轨迹</text>
+</g></g>
+<path d="M18 328H566" stroke="#5c6965" stroke-width="4"/><rect x="18" y="326" width="143" height="4" fill="#ff653e"><animate attributeName="width" from="0" to="548" dur="9s" repeatCount="indefinite"/></rect></g>
+</svg>
